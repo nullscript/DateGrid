@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <FileRef
+      location = "container:../..">
+   </FileRef>
+   <FileRef
+      location = "group:../../banner.png">
+   </FileRef>
+   <FileRef
+      location = "group:../../Package.swift">
+   </FileRef>
+   <FileRef
+      location = "group:../../README.md">
+   </FileRef>
+   <Group
+      location = "group:../../ScreenShots"
+      name = "ScreenShots">
+      <FileRef
+         location = "group:iPhone_screenShot.png">
+      </FileRef>
+      <FileRef
+         location = "group:iPhone_weekMode.png">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:../../Sources"
+      name = "Sources">
+      <Group
+         location = "group:DateGrid"
+         name = "DateGrid">
+         <FileRef
+            location = "group:DateGrid.swift">
+         </FileRef>
+         <Group
+            location = "group:WeekDaySymbols"
+            name = "WeekDaySymbols">
+            <FileRef
+               location = "group:WeekDaySymbols.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Extension"
+            name = "Extension">
+            <FileRef
+               location = "group:Calendar+genarageDates.swift">
+            </FileRef>
+            <FileRef
+               location = "group:DateFormatter+dateFormats.swift">
+            </FileRef>
+            <FileRef
+               location = "group:Date+dateFormat.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Cell"
+            name = "Cell">
+            <FileRef
+               location = "group:DateCell1.swift">
+            </FileRef>
+            <FileRef
+               location = "group:NormalDayCell.swift">
+            </FileRef>
+         </Group>
+         <Group
+            location = "group:Model"
+            name = "Model">
+            <FileRef
+               location = "group:CalenderModes.swift">
+            </FileRef>
+            <FileRef
+               location = "group:DateGridDate.swift">
+            </FileRef>
+         </Group>
+         <FileRef
+            location = "group:DateGridViewModel.swift">
+         </FileRef>
+      </Group>
+   </Group>
+   <Group
+      location = "group:../../Tests"
+      name = "Tests">
+      <FileRef
+         location = "group:LinuxMain.swift">
+      </FileRef>
+      <Group
+         location = "group:DateGridTests"
+         name = "DateGridTests">
+         <FileRef
+            location = "group:DateGridTests.swift">
+         </FileRef>
+         <FileRef
+            location = "group:DateGenerationTest.swift">
+         </FileRef>
+         <FileRef
+            location = "group:XCTestManifests.swift">
+         </FileRef>
+      </Group>
+   </Group>
+</Workspace>

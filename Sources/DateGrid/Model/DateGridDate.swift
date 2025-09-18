@@ -23,6 +23,10 @@ public struct DateGridDate {
         //TODO: implement
         return .monthDate
     }
+    
+    public func getDate() -> Date{
+        return date
+    }
 }
 
 enum DateGridDateType {

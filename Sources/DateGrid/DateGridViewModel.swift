@@ -14,7 +14,7 @@ class DateGridViewModel: ObservableObject {
         self.mode = mode
     }
     
-    @Environment(\.calendar) var calendar
+    let calendar = Calendar.current
     let interval: DateInterval
     var mode: CalendarMode
     
